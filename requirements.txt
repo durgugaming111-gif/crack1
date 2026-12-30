@@ -1,0 +1,9 @@
+flask
+pandas
+openpyxl
+scikit-learn
+reportlab
+# only for MySQL:
+pymysql
+# only for tests:
+pytest
